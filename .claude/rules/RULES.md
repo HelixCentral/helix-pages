@@ -24,10 +24,11 @@ Assume that a file that is committed is published.
   straight to `main` unless the owner asked for that commit.
 - **Other branches are short-lived.** A branch is cut from `dev` and merged back into `dev`, then
   deleted.
-- **Merge into `dev` before every push.** Finished work on a short-lived branch is merged into `dev`
+- **Merge into `dev` before you push.** Finished work on a short-lived branch is merged into `dev`
   locally first, and then `dev` is pushed, following the pull rule below.
-- **A short-lived branch is pushed on its own only if its name follows the branch naming
-  convention.** Any other branch is never pushed: merge it into `dev` and push `dev`.
+- **The one exception: a short-lived branch whose name follows the branch naming convention** may
+  be pushed on its own before that merge. A branch with any other name is never pushed: merge it
+  into `dev` and push `dev`.
 - **Branch naming convention:** `<type>/<description>`.
   - `<type>` is one of the commit types: `feat`, `fix`, `docs`, `refactor`, `chore`.
   - `<description>` is short English in lowercase kebab-case: letters, digits and hyphens.
