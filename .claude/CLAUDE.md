@@ -1,6 +1,6 @@
-# Instructions — helix-pages
+# Instructions — helixcentral.github.io
 
-This repo is **helix-pages**, an Obsidian "second brain" vault: Markdown notes, templates, index
+This repo is **helixcentral.github.io** (formerly helix-pages): the Helix promotion site in `docs/` (static HTML, meant for GitHub Pages at https://helixcentral.github.io/) plus an Obsidian "second brain" vault: Markdown notes, templates, index
 notes and Obsidian configuration. There is no application code, no build and no test suite. The
 root `README.md` explains how the vault is meant to be used. Read it before the first edit.
 
