@@ -24,6 +24,9 @@ Assume that a file that is committed is published.
   straight to `main` unless the owner asked for that commit.
 - **Other branches are short-lived.** A branch is cut from `dev` and merged back into `dev`, then
   deleted.
+- **Merge into `dev` before every push.** Finished work on a short-lived branch is merged into `dev`
+  locally first, and then `dev` is pushed, following the pull rule below. A short-lived branch is
+  never pushed on its own ahead of that merge.
 - **Never force-push** unless the owner asked for that rewrite. A normal push is a fast-forward.
 - **Pull before every push.** More than one machine can push, so a remote that moved is normal. Run
   `git fetch`, then `git pull --rebase origin <branch>`. On a conflict: `git rebase --abort`, tell
