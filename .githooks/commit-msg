@@ -1,0 +1,24 @@
+#!/bin/sh
+# Enforcement E1 (.claude/enforcements/ENFORCEMENT.md): no coding agent is credited in a commit
+# message. Lines starting with '#' are git comments and are ignored.
+
+msg_file="$1"
+if [ -z "$msg_file" ] || [ ! -f "$msg_file" ]; then
+  echo "commit-msg: no message file given" >&2
+  exit 1
+fi
+
+body=$(grep -v '^#' "$msg_file")
+
+if printf '%s\n' "$body" | grep -iqE '^[[:space:]]*co-authored-by:'; then
+  echo "commit rejected (E1): remove the Co-authored-by line from the message." >&2
+  exit 1
+fi
+
+agents='claude|copilot|codex|gemini|cursor|aider|devin|chatgpt|gpt|openai|anthropic'
+if printf '%s\n' "$body" | grep -iqE "generated (with|by)[^a-z]*.*($agents)"; then
+  echo "commit rejected (E1): remove the 'Generated with/by <agent>' line from the message." >&2
+  exit 1
+fi
+
+exit 0
