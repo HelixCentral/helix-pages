@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://helixcentral.github.io/helix-pages/sitemap.xml
+Sitemap: https://helixcentral.github.io/sitemap.xml
