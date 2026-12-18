@@ -48,7 +48,8 @@ owner is written in Vietnamese.
 
 - `main` is the published line. `dev` is the working line.
 - Work lands on `dev`, either as a commit there or as a short-lived branch merged into it.
-- Merge into `dev` locally before every push, then push `dev`.
+- Merge into `dev` locally before every push, then push `dev`. A short-lived branch is pushed on
+  its own only if it is named `<type>/<description>` (see `RULES.md`).
 - `dev` reaches `main` through a pull request. Opening, merging, or retargeting that pull request is
   the owner's decision.
 - The exact rules are in `RULES.md`.
