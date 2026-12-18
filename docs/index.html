@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helix: JSON-defined end-to-end tests on Playwright</title>
+  <meta name="description" content="Helix lets you write end-to-end tests as JSON files and run them on native @playwright/test, with schema validation, data-driven tests and a CLI.">
+  <link rel="canonical" href="https://helixcentral.github.io/helix-pages/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Helix">
+  <meta property="og:title" content="Helix: JSON-defined end-to-end tests on Playwright">
+  <meta property="og:description" content="Helix lets you write end-to-end tests as JSON files and run them on native @playwright/test, with schema validation, data-driven tests and a CLI.">
+  <meta property="og:url" content="https://helixcentral.github.io/helix-pages/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Helix: JSON-defined end-to-end tests on Playwright">
+  <meta name="twitter:description" content="Helix lets you write end-to-end tests as JSON files and run them on native @playwright/test, with schema validation, data-driven tests and a CLI.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Helix",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any platform with Node.js 22 or later",
+  "softwareRequirements": "Node.js 22+, @playwright/test >=1.40",
+  "description": "Write end-to-end tests as JSON files and run them on native @playwright/test.",
+  "url": "https://helixcentral.github.io/helix-pages/"
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="favicon.svg" alt="Helix logo" width="28" height="28"> Helix</a>
+      <nav aria-label="Main">
+        <ul>
+        <li><a href="./" aria-current="page">Project</a></li>
+        <li><a href="docs/">Docs</a></li>
+        <li><a href="updates/">Updates</a></li>
+        <li><a href="versions/">Versions</a></li>
+        <li><a href="blog/">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <h1>End-to-end tests written as JSON, run on Playwright</h1>
+      <p class="lead">Helix describes test cases and suites as JSON files, validates them against a schema, and runs them on native <code>@playwright/test</code>, on your machine or in your own CI.</p>
+      <p><a class="button" href="docs/getting-started.html">Get started</a> <a class="button ghost" href="versions/">Versions</a></p>
+      <p class="note">Helix has no public release yet. Installation from npm is coming soon.</p>
+    </section>
+    <section aria-labelledby="features">
+      <h2 id="features">What Helix does</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Tests as JSON</h3>
+          <p>Test cases live in <code>.testCase.json</code> files and suites in <code>.suite.json</code> files, with hooks, nested <code>describe</code> blocks, and <code>skip</code> / <code>only</code>.</p>
+        </article>
+        <article class="card">
+          <h3>Reusable building blocks</h3>
+          <p>Libraries called with <code>$lib</code> arguments, components, and named APIs keep shared steps in one place.</p>
+        </article>
+        <article class="card">
+          <h3>Steps and selectors</h3>
+          <p>UI, assert and control steps, with seven Playwright-style selector types.</p>
+        </article>
+        <article class="card">
+          <h3>Variables</h3>
+          <p><code>$var</code>, <code>$lib</code>, <code>$random</code> and <code>$date</code> fill values in at run time.</p>
+        </article>
+        <article class="card">
+          <h3>Schema validation</h3>
+          <p>Zod validation with readable errors, and a JSON Schema for autocomplete in your editor.</p>
+        </article>
+        <article class="card">
+          <h3>Data-driven tests</h3>
+          <p>Class, matrix and template approaches, with import from Excel.</p>
+        </article>
+        <article class="card">
+          <h3>CLI</h3>
+          <p><code>init</code>, <code>gen</code>, <code>test</code>, <code>validate</code>, <code>visual</code>, <code>expand</code> and <code>import-matrix</code>.</p>
+        </article>
+        <article class="card">
+          <h3>Native Playwright</h3>
+          <p>Runs on <code>@playwright/test</code> itself: traces, the HTML report and parallel workers work as usual, locally and in your own CI.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Helix: JSON-defined end-to-end tests on Playwright. Public release coming soon.</p>
+    </div>
+  </footer>
+</body>
+</html>

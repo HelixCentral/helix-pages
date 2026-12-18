@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helix CLI commands</title>
+  <meta name="description" content="The Helix command-line interface: init, gen, test, validate, visual, expand and import-matrix.">
+  <link rel="canonical" href="https://helixcentral.github.io/helix-pages/docs/cli.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Helix">
+  <meta property="og:title" content="Helix CLI commands">
+  <meta property="og:description" content="The Helix command-line interface: init, gen, test, validate, visual, expand and import-matrix.">
+  <meta property="og:url" content="https://helixcentral.github.io/helix-pages/docs/cli.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Helix CLI commands">
+  <meta name="twitter:description" content="The Helix command-line interface: init, gen, test, validate, visual, expand and import-matrix.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://helixcentral.github.io/helix-pages/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Docs",
+      "item": "https://helixcentral.github.io/helix-pages/docs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "CLI",
+      "item": "https://helixcentral.github.io/helix-pages/docs/cli.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../"><img src="../favicon.svg" alt="Helix logo" width="28" height="28"> Helix</a>
+      <nav aria-label="Main">
+        <ul>
+        <li><a href="../">Project</a></li>
+        <li><a href="../docs/" aria-current="page">Docs</a></li>
+        <li><a href="../updates/">Updates</a></li>
+        <li><a href="../versions/">Versions</a></li>
+        <li><a href="../blog/">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <nav class="doc-nav" aria-label="Documentation">
+      <ul>
+        <li><a href="../docs/">Overview</a></li>
+        <li><a href="../docs/getting-started.html">Getting started</a></li>
+        <li><a href="../docs/file-types.html">File types</a></li>
+        <li><a href="../docs/steps.html">Steps</a></li>
+        <li><a href="../docs/variables.html">Variables</a></li>
+        <li><a href="../docs/data-driven.html">Data-driven tests</a></li>
+        <li><a href="../docs/cli.html" aria-current="page">CLI</a></li>
+      </ul>
+    </nav>
+    <article class="doc">
+      <h1>CLI</h1>
+      <table>
+        <thead><tr><th scope="col">Command</th><th scope="col">Purpose</th></tr></thead>
+        <tbody>
+          <tr><td><code>init</code></td><td>Set up a project.</td></tr>
+          <tr><td><code>gen [name]</code></td><td>Interactively create a new resource file (test case, library, component; matrix and class when data-driven tests are on) in its conventional folder.</td></tr>
+          <tr><td><code>test</code></td><td>Run tests on <code>@playwright/test</code>.</td></tr>
+          <tr><td><code>validate</code></td><td>Check test files against the schema.</td></tr>
+          <tr><td><code>visual</code></td><td>Print a test's steps as a readable tree in the terminal.</td></tr>
+          <tr><td><code>expand &lt;template&gt; &lt;matrix&gt;</code></td><td>Turn a template test case and a matrix into a <code>.suite.json</code>.</td></tr>
+          <tr><td><code>import-matrix</code></td><td>Read an <code>.xlsx</code> sheet and write a <code>.matrix.json</code>.</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Full reference and examples are coming soon.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Helix: JSON-defined end-to-end tests on Playwright. Public release coming soon.</p>
+    </div>
+  </footer>
+</body>
+</html>
